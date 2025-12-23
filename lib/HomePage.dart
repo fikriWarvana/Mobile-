@@ -5,19 +5,11 @@ class HomePage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.redAccent,
-      body: Center(
-        child: Container(
-          height: 200,
-          width: 200,
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(8),
-            color: Colors.deepPurple,
-          ),
-          child: Center(
-            child: Text('data', style: TextStyle(color: Colors.white)),
-          ),
-        ),
+      body: Column(
+        children: [
+          Expanded(flex: 2, child: Container(color: Colors.amberAccent)),
+          Expanded(child: Container(color: Colors.blueAccent)),
+        ],
       ),
     );
   }
